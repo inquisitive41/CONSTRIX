@@ -1,0 +1,6 @@
+{
+  "name": "CONSTRIX",
+  "description": "Construction planning and management system (TZ-PUS-001) for projects, Gantt scheduling, estimates, materials, personnel, equipment, quality control, documents, and Uzbekistan regulatory compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
