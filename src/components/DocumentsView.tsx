@@ -4,6 +4,7 @@ import type { TranslationPack } from '../i18n';
 import { downloadTextCard } from '../lib/export';
 import { formatShortDate, statusColorClass } from '../lib/format';
 import type { DocumentItem, Project, RegulationItem } from '../types';
+import { SystemDocsPortal } from './SystemDocsPortal';
 import {
   ConfirmDeleteButton,
   EmptyState,
@@ -33,7 +34,7 @@ export function DocumentsView({
   onSaveReg: (payload: Partial<RegulationItem>) => Promise<void>;
   onDeleteReg: (id: number) => Promise<void>;
 }) {
-  const [tab, setTab] = useState<'docs' | 'regs'>('docs');
+  const [tab, setTab] = useState<'docs' | 'regs' | 'system'>('docs');
   const [docModal, setDocModal] = useState(false);
   const [regModal, setRegModal] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -115,7 +116,7 @@ export function DocumentsView({
               <Plus className="w-4 h-4" />
               {t.documents.newDoc}
             </button>
-          ) : (
+          ) : tab === 'regs' ? (
             <button
               type="button"
               onClick={() => setRegModal(true)}
@@ -124,11 +125,11 @@ export function DocumentsView({
               <Plus className="w-4 h-4" />
               {t.documents.newReg}
             </button>
-          )
+          ) : undefined
         }
       />
 
-      <div className="flex items-center gap-1.5 p-1 rounded-xl neu-inset w-fit">
+      <div className="flex flex-wrap items-center gap-1.5 p-1 rounded-xl neu-inset w-fit no-print">
         <button
           type="button"
           onClick={() => setTab('docs')}
@@ -150,6 +151,17 @@ export function DocumentsView({
           }`}
         >
           {t.documents.tabRegs} ({regulations.length})
+        </button>
+        <button
+          type="button"
+          onClick={() => setTab('system')}
+          className={`px-4 py-2 text-xs font-medium rounded-lg transition-colors whitespace-nowrap ${
+            tab === 'system'
+              ? 'bg-[var(--bg-surface-strong)] text-[var(--ink-primary)] shadow-sm'
+              : 'text-[var(--ink-muted)] hover:text-[var(--ink-primary)]'
+          }`}
+        >
+          Документация системы (9)
         </button>
       </div>
 
@@ -228,7 +240,7 @@ export function DocumentsView({
             </div>
           </div>
         )
-      ) : (
+      ) : tab === 'regs' ? (
         <div className="space-y-5">
           <div className="neu-surface-sm rounded-xl px-5 py-4 text-xs text-[var(--ink-secondary)] leading-relaxed">
             {t.documents.disclaimer}
@@ -275,6 +287,8 @@ export function DocumentsView({
             </div>
           </div>
         </div>
+      ) : (
+        <SystemDocsPortal />
       )}
 
       {/* Document Modal */}
