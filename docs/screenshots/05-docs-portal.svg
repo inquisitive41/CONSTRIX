@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="3" dy="4" stdDeviation="6" flood-color="#9BA5B4" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="860" fill="#E8ECF1"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="236" height="860" fill="#F0F3F7"/>
+  <line x1="236" y1="0" x2="236" y2="860" stroke="#CED5DF" stroke-width="1"/>
+  <text x="26" y="42" font-family="Noto Sans Display, Noto Sans" font-size="20" font-weight="800" letter-spacing="3" fill="#111827">CONSTRIX</text>
+  <line x1="0" y1="62" x2="236" y2="62" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="28" y="84" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="93" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Аналитика</text><rect x="28" y="126" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="135" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Проекты</text><rect x="28" y="168" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="177" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Планирование</text><rect x="28" y="210" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="219" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Смета</text><rect x="28" y="252" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="261" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Материалы</text><rect x="28" y="294" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="303" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Персонал</text><rect x="28" y="336" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="345" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Техника</text><rect x="28" y="378" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="387" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Контроль</text><rect x="14" y="406" width="208" height="36" rx="10" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/><rect x="28" y="420" width="10" height="10" rx="2" fill="#D63A27"/><text x="48" y="429" font-family="Noto Sans" font-size="13" font-weight="700" fill="#D63A27">Документы</text><rect x="28" y="462" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="471" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">AI-ассистент</text><rect x="28" y="504" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="513" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Администрирование</text>
+  <!-- Sidebar footer -->
+  <line x1="0" y1="776" x2="236" y2="776" stroke="#CED5DF" stroke-width="1"/>
+  <text x="24" y="805" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Алишер Каримов</text>
+  <text x="24" y="823" font-family="Noto Sans" font-size="11" fill="#5B6472">Администратор системы</text>
+  <!-- Top Bar -->
+  <rect x="236" y="0" width="1204" height="62" fill="#F0F3F7"/>
+  <line x1="236" y1="62" x2="1440" y2="62" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="268" y="14" width="290" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <text x="282" y="36" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Все проекты (портфель)</text>
+  <text x="538" y="36" font-family="Noto Sans" font-size="11" fill="#5B6472">▾</text>
+  <!-- Right controls -->
+  <rect x="1142" y="14" width="66" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1156" y="36" font-family="JetBrains Mono" font-size="12" font-weight="600" fill="#111827">UZS ▾</text>
+  <rect x="1220" y="14" width="142" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="1224" y="18" width="32" height="26" rx="6" fill="#F7F9FC"/>
+  <text x="1232" y="35" font-family="JetBrains Mono" font-size="11" font-weight="700" fill="#111827">RU</text>
+  <text x="1267" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">UZ</text>
+  <text x="1299" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EN</text>
+  <text x="1331" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">TR</text>
+  <rect x="1374" y="14" width="36" height="34" rx="8" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1386" y="36" font-family="Noto Sans" font-size="14" fill="#111827">☾</text>
+
+  <text x="272" y="112" font-family="Noto Sans Display, Noto Sans" font-size="26" font-weight="700" fill="#111827">Документы и нормативная база</text>
+  <text x="272" y="135" font-family="Noto Sans" font-size="13" fill="#5B6472">Реестр проектной документации, справочник норм РУз и комплект документации ТЗ-ПУС-001</text>
+
+  <rect x="272" y="156" width="510" height="38" rx="10" fill="#E1E6ED" stroke="#CED5DF"/>
+  <text x="292" y="179" font-family="Noto Sans" font-size="12" fill="#5B6472">Реестр документов (7)</text>
+  <text x="454" y="179" font-family="Noto Sans" font-size="12" fill="#5B6472">Нормативная база (8)</text>
+  <rect x="596" y="160" width="182" height="30" rx="8" fill="#F7F9FC"/>
+  <text x="610" y="179" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Документация системы (9)</text>
+
+  <!-- Left TOC -->
+  <g filter="url(#sh)">
+    <rect x="272" y="212" width="352" height="608" rx="16" fill="#F0F3F7" stroke="#CED5DF"/>
+  </g>
+  <text x="292" y="242" font-family="Noto Sans" font-size="12" font-weight="700" fill="#111827">Комплект документации ТЗ-ПУС-001</text>
+  <rect x="288" y="252" width="320" height="30" rx="8" fill="#E1E6ED" stroke="#CED5DF"/>
+  <text x="304" y="271" font-family="Noto Sans" font-size="11" fill="#5B6472">Поиск по коду или названию...</text>
+  <rect x="288" y="284" width="320" height="48" rx="10" fill="#F7F9FC" stroke="#CED5DF"/><text x="302" y="302" font-family="JetBrains Mono" font-size="11" font-weight="700" fill="#D63A27">DOC-TZ-001</text><text x="302" y="320" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Паспорт системы и ТЗ-ПУС-001</text><text x="302" y="358" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-ARC-002</text><text x="302" y="376" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Архитектура решения и слои</text><text x="302" y="414" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-DB-003</text><text x="302" y="432" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Схема БД PostgreSQL (15 таблиц)</text><text x="302" y="470" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-API-004</text><text x="302" y="488" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Спецификация REST API</text><text x="302" y="526" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-AI-005</text><text x="302" y="544" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">AI Gateway и импорт файлов</text><text x="302" y="582" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-SEC-006</text><text x="302" y="600" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Безопасность и матрица RBAC</text><text x="302" y="638" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-USR-007</text><text x="302" y="656" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Руководство пользователя</text><text x="302" y="694" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-OPS-008</text><text x="302" y="712" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Развёртывание и диагностика</text><text x="302" y="750" font-family="JetBrains Mono" font-size="11" fill="#5B6472">DOC-REG-009</text><text x="302" y="768" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Нормативная база РУз</text>
+
+  <!-- Right Reader -->
+  <g filter="url(#sh)">
+    <rect x="648" y="212" width="762" height="608" rx="16" fill="#F0F3F7" stroke="#CED5DF"/>
+  </g>
+  <text x="676" y="248" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#D63A27">DOC-TZ-001 · v1.0 · Утверждён</text>
+  <rect x="1256" y="232" width="60" height="30" rx="8" fill="#F7F9FC" stroke="#CED5DF"/>
+  <text x="1275" y="251" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">MD</text>
+  <rect x="1324" y="232" width="60" height="30" rx="8" fill="#F7F9FC" stroke="#CED5DF"/>
+  <text x="1342" y="251" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">PDF</text>
+  <text x="676" y="280" font-family="Noto Sans Display, Noto Sans" font-size="20" font-weight="700" fill="#111827">Паспорт системы и соответствие ТЗ-ПУС-001</text>
+  <text x="676" y="304" font-family="Noto Sans" font-size="12" fill="#5B6472">Общие сведения, цели автоматизации, ролевая модель и матрица соответствия модулям</text>
+  <line x1="648" y1="326" x2="1410" y2="326" stroke="#CED5DF"/>
+
+  <text x="676" y="360" font-family="Noto Sans" font-size="14" font-weight="700" fill="#111827">1. Реквизиты системы</text>
+  <rect x="676" y="376" width="706" height="170" rx="12" fill="#E1E6ED" stroke="#CED5DF"/>
+  <line x1="676" y1="414" x2="1382" y2="414" stroke="#CED5DF"/>
+  <text x="696" y="400" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ПАРАМЕТР</text>
+  <text x="920" y="400" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ЗНАЧЕНИЕ</text>
+
+  <text x="696" y="444" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Обозначение ТЗ</text>
+  <text x="920" y="444" font-family="JetBrains Mono" font-size="12" fill="#374151">ТЗ-ПУС-001, редакция 1.0</text>
+  <line x1="676" y1="458" x2="1382" y2="458" stroke="#CED5DF"/>
+  <text x="696" y="486" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Юрисдикция</text>
+  <text x="920" y="486" font-family="Noto Sans" font-size="12" fill="#374151">Республика Узбекистан (ШНК / ШНҚ / O‘z DSt)</text>
+  <line x1="676" y1="500" x2="1382" y2="500" stroke="#CED5DF"/>
+  <text x="696" y="528" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Языки / Валюты</text>
+  <text x="920" y="528" font-family="JetBrains Mono" font-size="12" fill="#374151">RU · UZ · EN · TR  /  UZS · USD · EUR</text>
+
+  <text x="676" y="582" font-family="Noto Sans" font-size="14" font-weight="700" fill="#111827">2. Соответствие нормативной базе РУз</text>
+  <rect x="676" y="598" width="706" height="190" rx="12" fill="#E1E6ED" stroke="#CED5DF"/>
+  <text x="696" y="630" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#111827">ЗРУ-676</text>
+  <text x="880" y="630" font-family="Noto Sans" font-size="12" fill="#374151">Градостроительный кодекс Республики Узбекистан</text>
+  <line x1="676" y1="646" x2="1382" y2="646" stroke="#CED5DF"/>
+  <text x="696" y="676" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#111827">ШНК 3.01.01-22</text>
+  <text x="880" y="676" font-family="Noto Sans" font-size="12" fill="#374151">Организация строительного производства</text>
+  <line x1="676" y1="692" x2="1382" y2="692" stroke="#CED5DF"/>
+  <text x="696" y="722" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#111827">ШНК 3.01.02-23</text>
+  <text x="880" y="722" font-family="Noto Sans" font-size="12" fill="#374151">Техника безопасности в строительстве</text>
+  <line x1="676" y1="738" x2="1382" y2="738" stroke="#CED5DF"/>
+  <text x="696" y="768" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#111827">ШНҚ 3.01.03-24</text>
+  <text x="880" y="768" font-family="Noto Sans" font-size="12" fill="#374151">Геодезические работы в строительстве</text>
+</svg>

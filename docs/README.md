@@ -28,6 +28,18 @@
 
 ---
 
+## Визуальные материалы и скриншоты (`docs/screenshots/`)
+
+| Файл | Экран | Тема |
+|---|---|---|
+| [`screenshots/01-analytics-dashboard.svg`](./screenshots/01-analytics-dashboard.svg) | Аналитика портфеля и KPI | Светлая |
+| [`screenshots/02-planning-gantt.svg`](./screenshots/02-planning-gantt.svg) | Календарное планирование и диаграмма Ганта | Светлая |
+| [`screenshots/03-ai-assistant-dark.svg`](./screenshots/03-ai-assistant-dark.svg) | AI-ассистент, импорт файлов и мини-Гант | Тёмная |
+| [`screenshots/04-estimates-boq.svg`](./screenshots/04-estimates-boq.svg) | Смета (BOQ) и отклонения план-факт | Светлая |
+| [`screenshots/05-docs-portal.svg`](./screenshots/05-docs-portal.svg) | Портал документации системы ТЗ-ПУС-001 | Светлая |
+
+---
+
 ## Правила ведения и контроля версий
 
 1. Любое изменение схемы БД, REST API, матрицы ролей или конфигурации AI Gateway должно сопровождаться обновлением соответствующего документа и увеличением минорной версии комплекта.

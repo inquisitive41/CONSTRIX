@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="3" dy="4" stdDeviation="6" flood-color="#9BA5B4" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="860" fill="#E8ECF1"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="236" height="860" fill="#F0F3F7"/>
+  <line x1="236" y1="0" x2="236" y2="860" stroke="#CED5DF" stroke-width="1"/>
+  <text x="26" y="42" font-family="Noto Sans Display, Noto Sans" font-size="20" font-weight="800" letter-spacing="3" fill="#111827">CONSTRIX</text>
+  <line x1="0" y1="62" x2="236" y2="62" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="28" y="84" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="93" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Аналитика</text><rect x="28" y="126" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="135" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Проекты</text><rect x="28" y="168" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="177" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Планирование</text><rect x="14" y="196" width="208" height="36" rx="10" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/><rect x="28" y="210" width="10" height="10" rx="2" fill="#D63A27"/><text x="48" y="219" font-family="Noto Sans" font-size="13" font-weight="700" fill="#D63A27">Смета</text><rect x="28" y="252" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="261" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Материалы</text><rect x="28" y="294" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="303" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Персонал</text><rect x="28" y="336" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="345" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Техника</text><rect x="28" y="378" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="387" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Контроль</text><rect x="28" y="420" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="429" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Документы</text><rect x="28" y="462" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="471" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">AI-ассистент</text><rect x="28" y="504" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="513" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Администрирование</text>
+  <!-- Sidebar footer -->
+  <line x1="0" y1="776" x2="236" y2="776" stroke="#CED5DF" stroke-width="1"/>
+  <text x="24" y="805" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Алишер Каримов</text>
+  <text x="24" y="823" font-family="Noto Sans" font-size="11" fill="#5B6472">Администратор системы</text>
+  <!-- Top Bar -->
+  <rect x="236" y="0" width="1204" height="62" fill="#F0F3F7"/>
+  <line x1="236" y1="62" x2="1440" y2="62" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="268" y="14" width="290" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <text x="282" y="36" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">PRJ-TSH-01 · Амир Темур Плаза</text>
+  <text x="538" y="36" font-family="Noto Sans" font-size="11" fill="#5B6472">▾</text>
+  <!-- Right controls -->
+  <rect x="1142" y="14" width="66" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1156" y="36" font-family="JetBrains Mono" font-size="12" font-weight="600" fill="#111827">UZS ▾</text>
+  <rect x="1220" y="14" width="142" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="1224" y="18" width="32" height="26" rx="6" fill="#F7F9FC"/>
+  <text x="1232" y="35" font-family="JetBrains Mono" font-size="11" font-weight="700" fill="#111827">RU</text>
+  <text x="1267" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">UZ</text>
+  <text x="1299" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EN</text>
+  <text x="1331" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">TR</text>
+  <rect x="1374" y="14" width="36" height="34" rx="8" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1386" y="36" font-family="Noto Sans" font-size="14" fill="#111827">☾</text>
+
+  <text x="272" y="112" font-family="Noto Sans Display, Noto Sans" font-size="26" font-weight="700" fill="#111827">Смета и ведомость объёмов работ (BOQ)</text>
+  <text x="272" y="135" font-family="Noto Sans" font-size="13" fill="#5B6472">Учёт расценок, план-факт стоимости и пакетный импорт позиций из XLSX / CSV</text>
+  <rect x="1078" y="92" width="146" height="36" rx="9" fill="#F7F9FC" stroke="#CED5DF"/>
+  <text x="1098" y="115" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">↑ Импорт XLSX/CSV</text>
+  <rect x="1234" y="92" width="176" height="36" rx="9" fill="#D63A27"/>
+  <text x="1256" y="115" font-family="Noto Sans" font-size="12" font-weight="600" fill="#FFFFFF">+ Добавить позицию</text>
+
+  <g filter="url(#sh)">
+    <rect x="272" y="160" width="364" height="102" rx="14" fill="#F0F3F7" stroke="#CED5DF"/>
+    <rect x="658" y="160" width="364" height="102" rx="14" fill="#F0F3F7" stroke="#CED5DF"/>
+    <rect x="1044" y="160" width="366" height="102" rx="14" fill="#F0F3F7" stroke="#CED5DF"/>
+  </g>
+  <text x="296" y="192" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Сметная стоимость (план)</text>
+  <text x="296" y="232" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#111827">185,0 млрд UZS</text>
+  <text x="682" y="192" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Фактические затраты</text>
+  <text x="682" y="232" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#111827">103,9 млрд UZS</text>
+  <text x="1068" y="192" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Остаток лимита</text>
+  <text x="1068" y="232" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#047857">81,1 млрд UZS</text>
+
+  <g filter="url(#sh)">
+    <rect x="272" y="286" width="1138" height="492" rx="16" fill="#F0F3F7" stroke="#CED5DF"/>
+  </g>
+  <text x="296" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">КОД</text>
+  <text x="394" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">НАИМЕНОВАНИЕ РАБОТ</text>
+  <text x="724" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ЕД.</text>
+  <text x="794" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ПЛАН ОБ.</text>
+  <text x="898" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ФАКТ ОБ.</text>
+  <text x="1008" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ПЛАН СУМ.</text>
+  <text x="1142" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ФАКТ СУМ.</text>
+  <text x="1294" y="324" font-family="Noto Sans" font-size="11" font-weight="700" fill="#5B6472">ОТКЛОН.</text>
+  <line x1="272" y1="338" x2="1410" y2="338" stroke="#CED5DF" stroke-width="1"/>
+  <line x1="272" y1="400" x2="1410" y2="400" stroke="#CED5DF" stroke-width="1"/><text x="296" y="376" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EST-01.01</text><text x="394" y="376" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Разработка котлована с вывозом</text><text x="724" y="376" font-family="Noto Sans" font-size="12" fill="#5B6472">м³</text><text x="794" y="376" font-family="JetBrains Mono" font-size="12" fill="#111827">18 500</text><text x="898" y="376" font-family="JetBrains Mono" font-size="12" fill="#111827">19 200</text><text x="1008" y="376" font-family="JetBrains Mono" font-size="12" fill="#111827">2,68 млрд</text><text x="1142" y="376" font-family="JetBrains Mono" font-size="12" fill="#111827">2,78 млрд</text><text x="1294" y="376" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#D63A27">+3,8%</text><line x1="272" y1="466" x2="1410" y2="466" stroke="#CED5DF" stroke-width="1"/><text x="296" y="442" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EST-01.02</text><text x="394" y="442" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Буронабивные сваи Ø800 мм</text><text x="724" y="442" font-family="Noto Sans" font-size="12" fill="#5B6472">п.м.</text><text x="794" y="442" font-family="JetBrains Mono" font-size="12" fill="#111827">3 200</text><text x="898" y="442" font-family="JetBrains Mono" font-size="12" fill="#111827">3 200</text><text x="1008" y="442" font-family="JetBrains Mono" font-size="12" fill="#111827">5,92 млрд</text><text x="1142" y="442" font-family="JetBrains Mono" font-size="12" fill="#111827">5,92 млрд</text><text x="1294" y="442" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#047857">0,0%</text><line x1="272" y1="532" x2="1410" y2="532" stroke="#CED5DF" stroke-width="1"/><text x="296" y="508" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EST-01.03</text><text x="394" y="508" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Бетонирование каркаса В30</text><text x="724" y="508" font-family="Noto Sans" font-size="12" fill="#5B6472">м³</text><text x="794" y="508" font-family="JetBrains Mono" font-size="12" fill="#111827">14 800</text><text x="898" y="508" font-family="JetBrains Mono" font-size="12" fill="#111827">13 650</text><text x="1008" y="508" font-family="JetBrains Mono" font-size="12" fill="#111827">43,66 млрд</text><text x="1142" y="508" font-family="JetBrains Mono" font-size="12" fill="#111827">40,27 млрд</text><text x="1294" y="508" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#047857">-7,8%</text><line x1="272" y1="598" x2="1410" y2="598" stroke="#CED5DF" stroke-width="1"/><text x="296" y="574" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EST-01.04</text><text x="394" y="574" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Алюминиевые витражи Schüco</text><text x="724" y="574" font-family="Noto Sans" font-size="12" fill="#5B6472">м²</text><text x="794" y="574" font-family="JetBrains Mono" font-size="12" fill="#111827">11 200</text><text x="898" y="574" font-family="JetBrains Mono" font-size="12" fill="#111827">6 500</text><text x="1008" y="574" font-family="JetBrains Mono" font-size="12" fill="#111827">54,32 млрд</text><text x="1142" y="574" font-family="JetBrains Mono" font-size="12" fill="#111827">31,53 млрд</text><text x="1294" y="574" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#5B6472">-42,0%</text><line x1="272" y1="664" x2="1410" y2="664" stroke="#CED5DF" stroke-width="1"/><text x="296" y="640" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EST-01.05</text><text x="394" y="640" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Вентиляция VRF и электрика</text><text x="724" y="640" font-family="Noto Sans" font-size="12" fill="#5B6472">компл.</text><text x="794" y="640" font-family="JetBrains Mono" font-size="12" fill="#111827">1,00</text><text x="898" y="640" font-family="JetBrains Mono" font-size="12" fill="#111827">0,42</text><text x="1008" y="640" font-family="JetBrains Mono" font-size="12" fill="#111827">46,50 млрд</text><text x="1142" y="640" font-family="JetBrains Mono" font-size="12" fill="#111827">19,53 млрд</text><text x="1294" y="640" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#5B6472">-58,0%</text><line x1="272" y1="730" x2="1410" y2="730" stroke="#CED5DF" stroke-width="1"/><text x="296" y="706" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EST-01.06</text><text x="394" y="706" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Чистовая отделка МОП</text><text x="724" y="706" font-family="Noto Sans" font-size="12" fill="#5B6472">м²</text><text x="794" y="706" font-family="JetBrains Mono" font-size="12" fill="#111827">9 400</text><text x="898" y="706" font-family="JetBrains Mono" font-size="12" fill="#111827">1 150</text><text x="1008" y="706" font-family="JetBrains Mono" font-size="12" fill="#111827">31,92 млрд</text><text x="1142" y="706" font-family="JetBrains Mono" font-size="12" fill="#111827">3,90 млрд</text><text x="1294" y="706" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#5B6472">-87,8%</text>
+</svg>

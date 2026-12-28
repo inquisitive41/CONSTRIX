@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="3" dy="4" stdDeviation="6" flood-color="#9BA5B4" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="860" fill="#E8ECF1"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="236" height="860" fill="#F0F3F7"/>
+  <line x1="236" y1="0" x2="236" y2="860" stroke="#CED5DF" stroke-width="1"/>
+  <text x="26" y="42" font-family="Noto Sans Display, Noto Sans" font-size="20" font-weight="800" letter-spacing="3" fill="#111827">CONSTRIX</text>
+  <line x1="0" y1="62" x2="236" y2="62" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="14" y="70" width="208" height="36" rx="10" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/><rect x="28" y="84" width="10" height="10" rx="2" fill="#D63A27"/><text x="48" y="93" font-family="Noto Sans" font-size="13" font-weight="700" fill="#D63A27">Аналитика</text><rect x="28" y="126" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="135" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Проекты</text><rect x="28" y="168" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="177" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Планирование</text><rect x="28" y="210" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="219" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Смета</text><rect x="28" y="252" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="261" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Материалы</text><rect x="28" y="294" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="303" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Персонал</text><rect x="28" y="336" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="345" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Техника</text><rect x="28" y="378" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="387" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Контроль</text><rect x="28" y="420" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="429" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Документы</text><rect x="28" y="462" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="471" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">AI-ассистент</text><rect x="28" y="504" width="10" height="10" rx="2" fill="none" stroke="#5B6472" stroke-width="1.4"/><text x="48" y="513" font-family="Noto Sans" font-size="13" font-weight="500" fill="#374151">Администрирование</text>
+  <!-- Sidebar footer -->
+  <line x1="0" y1="776" x2="236" y2="776" stroke="#CED5DF" stroke-width="1"/>
+  <text x="24" y="805" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Алишер Каримов</text>
+  <text x="24" y="823" font-family="Noto Sans" font-size="11" fill="#5B6472">Администратор системы</text>
+  <!-- Top Bar -->
+  <rect x="236" y="0" width="1204" height="62" fill="#F0F3F7"/>
+  <line x1="236" y1="62" x2="1440" y2="62" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="268" y="14" width="290" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <text x="282" y="36" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">Все проекты (портфель)</text>
+  <text x="538" y="36" font-family="Noto Sans" font-size="11" fill="#5B6472">▾</text>
+  <!-- Right controls -->
+  <rect x="1142" y="14" width="66" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1156" y="36" font-family="JetBrains Mono" font-size="12" font-weight="600" fill="#111827">UZS ▾</text>
+  <rect x="1220" y="14" width="142" height="34" rx="8" fill="#E1E6ED" stroke="#CED5DF" stroke-width="1"/>
+  <rect x="1224" y="18" width="32" height="26" rx="6" fill="#F7F9FC"/>
+  <text x="1232" y="35" font-family="JetBrains Mono" font-size="11" font-weight="700" fill="#111827">RU</text>
+  <text x="1267" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">UZ</text>
+  <text x="1299" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">EN</text>
+  <text x="1331" y="35" font-family="JetBrains Mono" font-size="11" fill="#5B6472">TR</text>
+  <rect x="1374" y="14" width="36" height="34" rx="8" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1386" y="36" font-family="Noto Sans" font-size="14" fill="#111827">☾</text>
+
+  <text x="272" y="112" font-family="Noto Sans Display, Noto Sans" font-size="26" font-weight="700" fill="#111827">Аналитика портфеля</text>
+  <text x="272" y="135" font-family="Noto Sans" font-size="13" fill="#5B6472">Сводные KPI, бюджет план-факт и операционный контроль по объектам РУз</text>
+  <rect x="1156" y="92" width="128" height="36" rx="9" fill="#F7F9FC" stroke="#CED5DF" stroke-width="1"/>
+  <text x="1178" y="115" font-family="Noto Sans" font-size="12" font-weight="600" fill="#111827">↓ Экспорт XLSX</text>
+  <rect x="1294" y="92" width="116" height="36" rx="9" fill="#D63A27"/>
+  <text x="1313" y="115" font-family="Noto Sans" font-size="12" font-weight="600" fill="#FFFFFF">Печать / PDF</text>
+
+  <!-- 4 KPI Tiles -->
+  <g filter="url(#sh)">
+    <rect x="272" y="160" width="268" height="106" rx="14" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+    <rect x="558" y="160" width="268" height="106" rx="14" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+    <rect x="844" y="160" width="268" height="106" rx="14" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+    <rect x="1130" y="160" width="280" height="106" rx="14" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+  </g>
+  <text x="294" y="190" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Плановый бюджет портфеля</text>
+  <text x="294" y="226" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#111827">345,0 млрд</text>
+  <text x="294" y="248" font-family="JetBrains Mono" font-size="11" fill="#5B6472">UZS · 3 активных объекта</text>
+
+  <text x="580" y="190" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Фактические расходы</text>
+  <text x="580" y="226" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#111827">222,4 млрд</text>
+  <text x="580" y="248" font-family="JetBrains Mono" font-size="11" fill="#047857">64,5% освоения бюджета</text>
+
+  <text x="866" y="190" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Средняя готовность СМР</text>
+  <text x="866" y="226" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#D63A27">61,0%</text>
+  <text x="866" y="248" font-family="JetBrains Mono" font-size="11" fill="#5B6472">17 задач · 1 с задержкой</text>
+
+  <text x="1152" y="190" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">Контроль и дефицит</text>
+  <text x="1152" y="226" font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#111827">4 / 3</text>
+  <text x="1152" y="248" font-family="JetBrains Mono" font-size="11" fill="#5B6472">дефицит мат. / открытые замеч.</text>
+
+  <!-- Chart Card -->
+  <g filter="url(#sh)">
+    <rect x="272" y="290" width="600" height="300" rx="16" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+  </g>
+  <text x="296" y="324" font-family="Noto Sans" font-size="15" font-weight="700" fill="#111827">Бюджет план-факт по объектам (млрд UZS)</text>
+  <rect x="690" y="313" width="12" height="12" rx="2" fill="#D63A27"/>
+  <text x="708" y="323" font-family="Noto Sans" font-size="11" fill="#5B6472">План</text>
+  <rect x="756" y="313" width="12" height="12" rx="2" fill="#64748B"/>
+  <text x="774" y="323" font-family="Noto Sans" font-size="11" fill="#5B6472">Факт</text>
+
+  <!-- Gridlines -->
+  <line x1="330" y1="362" x2="844" y2="362" stroke="#CED5DF" stroke-dasharray="3,3"/>
+  <text x="294" y="366" font-family="JetBrains Mono" font-size="10" fill="#5B6472">200</text>
+  <line x1="330" y1="406" x2="844" y2="406" stroke="#CED5DF" stroke-dasharray="3,3"/>
+  <text x="294" y="410" font-family="JetBrains Mono" font-size="10" fill="#5B6472">150</text>
+  <line x1="330" y1="450" x2="844" y2="450" stroke="#CED5DF" stroke-dasharray="3,3"/>
+  <text x="294" y="454" font-family="JetBrains Mono" font-size="10" fill="#5B6472">100</text>
+  <line x1="330" y1="494" x2="844" y2="494" stroke="#CED5DF" stroke-dasharray="3,3"/>
+  <text x="300" y="498" font-family="JetBrains Mono" font-size="10" fill="#5B6472">50</text>
+  <line x1="330" y1="538" x2="844" y2="538" stroke="#CED5DF" stroke-width="1"/>
+  <text x="306" y="542" font-family="JetBrains Mono" font-size="10" fill="#5B6472">0</text>
+
+  <!-- Bars -->
+  <rect x="378" y="375" width="38" height="163" rx="4" fill="#D63A27"/>
+  <rect x="424" y="434" width="38" height="104" rx="4" fill="#64748B"/>
+  <text x="370" y="560" font-family="Noto Sans" font-size="11" font-weight="600" fill="#374151">Амир Темур Плаза</text>
+
+  <rect x="546" y="454" width="38" height="84" rx="4" fill="#D63A27"/>
+  <rect x="592" y="472" width="38" height="66" rx="4" fill="#64748B"/>
+  <text x="536" y="560" font-family="Noto Sans" font-size="11" font-weight="600" fill="#374151">Самарканд Карго</text>
+
+  <rect x="714" y="482" width="38" height="56" rx="4" fill="#D63A27"/>
+  <rect x="760" y="512" width="38" height="26" rx="4" fill="#64748B"/>
+  <text x="720" y="560" font-family="Noto Sans" font-size="11" font-weight="600" fill="#374151">Бухара Мед</text>
+
+  <!-- Readiness Card -->
+  <g filter="url(#sh)">
+    <rect x="894" y="290" width="516" height="300" rx="16" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+  </g>
+  <text x="918" y="324" font-family="Noto Sans" font-size="15" font-weight="700" fill="#111827">Готовность по объектам</text>
+
+  <text x="918" y="374" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">PRJ-TSH-01 · Амир Темур Плаза</text>
+  <text x="1340" y="374" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#D63A27">64%</text>
+  <rect x="918" y="388" width="466" height="12" rx="6" fill="#E1E6ED"/>
+  <rect x="918" y="388" width="298" height="12" rx="6" fill="#D63A27"/>
+
+  <text x="918" y="440" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">PRJ-SMK-02 · Самарканд Карго</text>
+  <text x="1340" y="440" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#047857">78%</text>
+  <rect x="918" y="454" width="466" height="12" rx="6" fill="#E1E6ED"/>
+  <rect x="918" y="454" width="363" height="12" rx="6" fill="#047857"/>
+
+  <text x="918" y="506" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">PRJ-BKH-03 · Бухара Мед</text>
+  <text x="1340" y="506" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#64748B">41%</text>
+  <rect x="918" y="520" width="466" height="12" rx="6" fill="#E1E6ED"/>
+  <rect x="918" y="520" width="191" height="12" rx="6" fill="#64748B"/>
+
+  <text x="918" y="566" font-family="JetBrains Mono" font-size="11" fill="#5B6472">ТЗ-ПУС-001 · Юрисдикция: Республика Узбекистан</text>
+
+  <!-- Summary Table -->
+  <g filter="url(#sh)">
+    <rect x="272" y="614" width="1138" height="214" rx="16" fill="#F0F3F7" stroke="#CED5DF" stroke-width="1"/>
+  </g>
+  <text x="296" y="646" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">КОД</text>
+  <text x="410" y="646" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">ОБЪЕКТ СТРОИТЕЛЬСТВА</text>
+  <text x="740" y="646" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">РЕГИОН</text>
+  <text x="880" y="646" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">ПЛАН (UZS)</text>
+  <text x="1060" y="646" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">ФАКТ (UZS)</text>
+  <text x="1250" y="646" font-family="Noto Sans" font-size="12" font-weight="600" fill="#5B6472">СРОК СДАЧИ</text>
+  <line x1="272" y1="660" x2="1410" y2="660" stroke="#CED5DF" stroke-width="1"/>
+
+  <text x="296" y="694" font-family="JetBrains Mono" font-size="12" fill="#5B6472">PRJ-TSH-01</text>
+  <text x="410" y="694" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Бизнес-центр «Амир Темур Плаза»</text>
+  <text x="740" y="694" font-family="Noto Sans" font-size="13" fill="#374151">Ташкент</text>
+  <text x="880" y="694" font-family="JetBrains Mono" font-size="12" fill="#111827">185,0 млрд</text>
+  <text x="1060" y="694" font-family="JetBrains Mono" font-size="12" fill="#111827">118,4 млрд</text>
+  <text x="1250" y="694" font-family="JetBrains Mono" font-size="12" fill="#5B6472">30.04.2027</text>
+  <line x1="296" y1="714" x2="1386" y2="714" stroke="#CED5DF" stroke-width="1"/>
+
+  <text x="296" y="746" font-family="JetBrains Mono" font-size="12" fill="#5B6472">PRJ-SMK-02</text>
+  <text x="410" y="746" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Логистический хаб «Самарканд Карго»</text>
+  <text x="740" y="746" font-family="Noto Sans" font-size="13" fill="#374151">Самарканд</text>
+  <text x="880" y="746" font-family="JetBrains Mono" font-size="12" fill="#111827">96,0 млрд</text>
+  <text x="1060" y="746" font-family="JetBrains Mono" font-size="12" fill="#111827">74,9 млрд</text>
+  <text x="1250" y="746" font-family="JetBrains Mono" font-size="12" fill="#5B6472">20.01.2027</text>
+  <line x1="296" y1="766" x2="1386" y2="766" stroke="#CED5DF" stroke-width="1"/>
+
+  <text x="296" y="798" font-family="JetBrains Mono" font-size="12" fill="#5B6472">PRJ-BKH-03</text>
+  <text x="410" y="798" font-family="Noto Sans" font-size="13" font-weight="600" fill="#111827">Медицинский центр «Бухара Мед»</text>
+  <text x="740" y="798" font-family="Noto Sans" font-size="13" fill="#374151">Бухара</text>
+  <text x="880" y="798" font-family="JetBrains Mono" font-size="12" fill="#111827">64,0 млрд</text>
+  <text x="1060" y="798" font-family="JetBrains Mono" font-size="12" fill="#111827">29,1 млрд</text>
+  <text x="1250" y="798" font-family="JetBrains Mono" font-size="12" fill="#5B6472">15.06.2027</text>
+</svg>
